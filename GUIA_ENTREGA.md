@@ -51,7 +51,8 @@ El sistema utiliza dos entidades principales en PostgreSQL:
 ### Requisitos Previos
 1. Tener **Docker Desktop** iniciado.
 2. Ejecutar `docker-compose up -d` para levantar la base de datos.
-3. Iniciar la app con `npm run start:dev`.
+3. Configurar el archivo `.env` (crearlo a partir de `.env.example`).
+4. Iniciar la app con `npm run start:dev`.
 4. Acceder al Centro de Pruebas: [http://localhost:3000/api](http://localhost:3000/api)
 
 ### Flujo de Prueba Sugerido

@@ -29,7 +29,18 @@ Se implementó la autenticación basada en **JWT (JSON Web Tokens)** mediante Pa
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) iniciado.
 - [Node.js](https://nodejs.org/) (v16 o superior).
 
-### 2. Instalación y Ejecución
+### 2. Configuración de Entorno
+Crea un archivo `.env` en la raíz del proyecto basándote en el archivo `.env.example`:
+
+```bash
+cp .env.example .env
+```
+
+Asegúrate de configurar las siguientes variables:
+- `DB_PASSWORD`: Tu contraseña de PostgreSQL.
+- `JWT_SECRET`: Una clave segura para los tokens (puedes usar una cadena aleatoria).
+
+### 3. Instalación y Ejecución
 ```bash
 # Instalar dependencias
 npm install
